@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+  <rect width="1920" height="960" fill="#CAD6CC"/>
+  <rect x="64" y="64" width="1792" height="832" rx="48" fill="#141519" stroke="#141519" stroke-width="4"/>
+  <rect x="120" y="120" width="380" height="52" rx="26" fill="#F7D154"/>
+  <text x="150" y="154" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#141519">NDROIDHUB STUDIO • 1,000 SCREENS</text>
+  <text x="120" y="300" font-family="Syne, sans-serif" font-size="86" font-weight="800" fill="#F4F5F0">BITEPILOT AI</text>
+  <text x="120" y="390" font-family="Space Grotesk, sans-serif" font-size="42" font-weight="700" fill="#9BE15D">Editorial Restaurant Ops &amp; POS Mega UI Kit</text>
+  <rect x="120" y="450" width="260" height="64" rx="32" fill="#F26444"/>
+  <text x="156" y="490" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#141519">500 Mobile + 500 Web</text>
+  <rect x="400" y="450" width="260" height="64" rx="32" fill="#6D74F2"/>
+  <text x="436" y="490" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Flutter + React + Figma</text>
+  <rect x="1220" y="140" width="560" height="680" rx="44" fill="#F26444" stroke="#F4F5F0" stroke-width="4"/>
+  <text x="1270" y="230" font-family="Syne, sans-serif" font-size="36" font-weight="800" fill="#141519">REVENUE + AI OPS</text>
+  <text x="1270" y="320" font-family="JetBrains Mono, monospace" font-size="54" font-weight="700" fill="#141519">$156,900.67</text>
+  <rect x="1270" y="380" width="460" height="380" rx="28" fill="#F7D154" stroke="#141519" stroke-width="3"/>
+</svg>

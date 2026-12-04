@@ -1,0 +1,30 @@
+{
+  "totalIcons": 24,
+  "size": "24x24",
+  "icons": [
+    "pos_terminal",
+    "kds_ticket",
+    "chef_hat",
+    "revenue_chart",
+    "labor_clock",
+    "tip_pool",
+    "inventory_box",
+    "invoice_ocr",
+    "delivery_moto",
+    "table_floor",
+    "qr_scan",
+    "voice_mic",
+    "ai_spark",
+    "alert_badge",
+    "store_front",
+    "payroll_sync",
+    "health_grade",
+    "receipt_print",
+    "split_bill",
+    "gift_card",
+    "review_star",
+    "waitlist_sms",
+    "lock_pin",
+    "arrow_diag"
+  ]
+}

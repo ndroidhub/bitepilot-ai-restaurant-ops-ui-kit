@@ -1,0 +1,20 @@
+{
+  "page": "03 Components & 6 Mascots",
+  "mascots": [
+    "cashRegisterBot",
+    "chefCopilot",
+    "foodTruckVan",
+    "radialShiftClock",
+    "inventoryOwl",
+    "deliveryRocket"
+  ],
+  "components": [
+    "EditorialBentoCard",
+    "EditorialPillTag",
+    "EditorialHeaderBar",
+    "EditorialBottomDock",
+    "StackedRevenueBarChart",
+    "WavyCapacityAreaChart",
+    "RadialShiftClockDial"
+  ]
+}

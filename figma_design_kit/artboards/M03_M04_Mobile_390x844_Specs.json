@@ -1,0 +1,20 @@
+{
+  "viewport": "390x844",
+  "platform": "Flutter Mobile",
+  "batch": "Batch 2 (M03 + M04)",
+  "totalScreens": 100,
+  "modules": [
+    {
+      "id": "M03",
+      "name": "Live Revenue, P&L & Prime Cost Analytics",
+      "range": "m03_01 - m03_50",
+      "count": 50
+    },
+    {
+      "id": "M04",
+      "name": "Smart POS Terminal & Dining Floor Map",
+      "range": "m04_01 - m04_50",
+      "count": 50
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "viewport": "390x844",
+  "platform": "Flutter Mobile",
+  "batch": "Batch 1 (M01 + M02)",
+  "totalScreens": 100,
+  "modules": [
+    {
+      "id": "M01",
+      "name": "Onboarding, Multi-Location Setup & Role Auth",
+      "range": "m01_01 - m01_50",
+      "count": 50
+    },
+    {
+      "id": "M02",
+      "name": "AI Operations Lead & Voice Co-Pilot",
+      "range": "m02_01 - m02_50",
+      "count": 50
+    }
+  ]
+}

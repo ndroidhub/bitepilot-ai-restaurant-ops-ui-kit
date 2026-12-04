@@ -1,0 +1,20 @@
+{
+  "viewport": "390x844",
+  "platform": "Flutter Mobile",
+  "batch": "Batch 4 (M07 + M08)",
+  "totalScreens": 100,
+  "modules": [
+    {
+      "id": "M07",
+      "name": "Staff Scheduling, Labor Cost & Tip Pooling",
+      "range": "m07_01 - m07_50",
+      "count": 50
+    },
+    {
+      "id": "M08",
+      "name": "Customer CRM, Loyalty & AI Review Guard",
+      "range": "m08_01 - m08_50",
+      "count": 50
+    }
+  ]
+}

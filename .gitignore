@@ -1,0 +1,32 @@
+# Paid full source & packaging directories (NEVER push to public repo)
+/lib/
+/react_tailwind_kit/
+/Done/
+/Screenshots/
+/_MANUAL_AI_INBOX/
+/IMAGE_PROMPTS/
+/documentation/
+/Listing/
+/Shorts_Reels/
+/assets/
+/test/
+pubspec.yaml
+pubspec.lock
+BUYER_DOCUMENTATION.md
+00_ARENA_AI_WARMUP_PROMPT.txt
+*.py
+
+# Ignore temporary/extra gif_frames except the 2 curated README GIFs
+gif_frames/*
+!gif_frames/bitepilot_ai_live_demo.gif
+!gif_frames/02_animated_demos/
+gif_frames/02_animated_demos/*
+!gif_frames/02_animated_demos/bitepilot_ai_kds_pos_loop.gif
+
+# Build & IDE artifacts
+.dart_tool/
+build/
+**/node_modules/
+**/dist/
+.DS_Store
+Thumbs.db

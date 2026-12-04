@@ -1,0 +1,21 @@
+{
+  "viewport": "1440x900",
+  "platform": "React + Tailwind Desktop Command Center",
+  "batch": "Batch 5 (M09 + M10)",
+  "totalScreens": 100,
+  "cumulativeTotal": 500,
+  "modules": [
+    {
+      "id": "M09",
+      "name": "Delivery Aggregators & 3rd-Party Integrations",
+      "range": "m09_01 - m09_50",
+      "count": 50
+    },
+    {
+      "id": "M10",
+      "name": "Multi-Store Franchise Command, Compliance & Design System Explorer",
+      "range": "m10_01 - m10_50",
+      "count": 50
+    }
+  ]
+}

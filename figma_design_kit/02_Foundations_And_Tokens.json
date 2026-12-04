@@ -1,0 +1,60 @@
+{
+  "brand": "BitePilot AI \u2014 Editorial Restaurant Ops & POS Mega UI Kit",
+  "studio": "NdroidHub Studio (@ndroidhub)",
+  "contact": "ndroidhub@tuta.io",
+  "canonicalUrl": "https://ndroidhub.gumroad.com/l/bitepilot-ai-restaurant-ops-ui-kit",
+  "version": "1.0.0",
+  "colors": {
+    "light": {
+      "canvasAlabaster": "#F4F5F0",
+      "canvasSage": "#CAD6CC",
+      "cardLight": "#FFFFFF",
+      "cardDark": "#141519",
+      "inkBorder": "#141519",
+      "textPrimary": "#141519",
+      "textMuted": "#5A5D66"
+    },
+    "dark": {
+      "canvasCarbon": "#0D0E12",
+      "cardSurface": "#161821",
+      "elevatedPill": "#222533",
+      "inkBorder": "#2E3346",
+      "textPrimary": "#F4F5F0",
+      "textMuted": "#9CA3AF"
+    },
+    "accents": {
+      "coral": "#F26444",
+      "periwinkle": "#6D74F2",
+      "butter": "#F7D154",
+      "mint": "#9BE15D"
+    }
+  },
+  "typography": {
+    "display": "Space Grotesk / Syne",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "radii": {
+    "bentoCard": 24,
+    "pill": 999,
+    "innerTile": 16
+  },
+  "strokes": {
+    "editorialHairline": 1.5
+  },
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    },
+    "showcaseMobile": {
+      "width": 412,
+      "height": 850
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "page": "02 Foundations & Tokens"
+}
