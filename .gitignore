@@ -25,6 +25,13 @@ gif_frames/02_animated_demos/*
 
 # Build & IDE artifacts
 .dart_tool/
+.idea/
+.metadata
+.flutter-plugins-dependencies
+*.iml
+/web/
+analysis_options.yaml
+00_GOOGLE_AI_STUDIO_BEHANCE_PROMPT.txt
 build/
 **/node_modules/
 **/dist/

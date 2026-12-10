@@ -22,14 +22,14 @@ class _M0101SplashScreenState extends State<M0101SplashScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
+          const Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const EditorialPillTag(
+              EditorialPillTag(
                 label: 'BITEPILOT AI v4.2',
                 backgroundColor: BitePilotColors.butter,
               ),
-              const LiveStatusBadge(label: 'US-EAST', color: BitePilotColors.mint),
+              LiveStatusBadge(label: 'US-EAST', color: BitePilotColors.mint),
             ],
           ),
           const Spacer(),
@@ -89,27 +89,32 @@ class _M0101SplashScreenState extends State<M0101SplashScreen> {
             onTap: () => setState(() {}),
             child: Row(
               children: [
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Launch $_selectedMode',
-                      style: BitePilotTypography.display(
-                        context,
-                        size: 18,
-                        color: BitePilotColors.alabaster,
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Launch $_selectedMode',
+                        overflow: TextOverflow.ellipsis,
+                        style: BitePilotTypography.display(
+                          context,
+                          size: 18,
+                          color: BitePilotColors.alabaster,
+                        ),
                       ),
-                    ),
-                    Text(
-                      'The Daily Grind, NY • Ready',
-                      style: BitePilotTypography.mono(
-                        context,
-                        size: 11,
-                        color: BitePilotColors.mint,
+                      Text(
+                        'The Daily Grind, NY • Ready',
+                        overflow: TextOverflow.ellipsis,
+                        style: BitePilotTypography.mono(
+                          context,
+                          size: 11,
+                          color: BitePilotColors.mint,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
+                const SizedBox(width: 36),
               ],
             ),
           ),
@@ -254,7 +259,7 @@ class _M01ConceptScreenState extends State<M01ConceptScreen> {
                               spacing: 8,
                               runSpacing: 6,
                               children: [
-                                EditorialPillTag(
+                                const EditorialPillTag(
                                   label: '● < 20 seats',
                                   backgroundColor: BitePilotColors.alabaster,
                                   textColor: BitePilotColors.ink,
@@ -312,11 +317,11 @@ class _M0108RoleWelcomeScreenState extends State<M0108RoleWelcomeScreen> {
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        Row(
+        const Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            const EditorialPillTag(label: 'ROLE WELCOME', backgroundColor: BitePilotColors.periwinkle, textColor: Colors.white),
-            const LiveStatusBadge(label: '4 ROLES', color: BitePilotColors.mint),
+            EditorialPillTag(label: 'ROLE WELCOME', backgroundColor: BitePilotColors.periwinkle, textColor: Colors.white),
+            LiveStatusBadge(label: '4 ROLES', color: BitePilotColors.mint),
           ],
         ),
         const SizedBox(height: 12),
